@@ -20,7 +20,7 @@ Selenium Webdriver Architectire is made up of four major components
 3. Browser Drivers 
 4. Browsers
 
-Internal working of Selenium WebDriver
+# Internal working of Selenium WebDriver
 
 1. A tester writes an automation test script targeting a specific browser driver.
 2. When they click the “Run” button, the script is converted to the API format with data in JSON format. 
