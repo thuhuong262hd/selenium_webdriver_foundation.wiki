@@ -17,5 +17,8 @@ Selenium Webdriver Architectire is made up of four major components
 2. JSON wire protocol over HTTP 
 3. Browser Drivers 
 4. Browsers
+
+<img width="808" alt="image" src="https://github.com/thuhuong262hd/selenium_webdriver_foundation/assets/22976405/19b03dd9-f0ea-4802-9171-4d4eebdb158d">
+
  
 
