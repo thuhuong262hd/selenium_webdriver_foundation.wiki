@@ -20,6 +20,15 @@ Selenium Webdriver Architectire is made up of four major components
 3. Browser Drivers 
 4. Browsers
 
+Internal working of Selenium WebDriver
 
+1. A tester writes an automation test script targeting a specific browser driver.
+2. When they click the “Run” button, the script is converted to the API format with data in JSON format. 
+3. This data is then transferred to a browser driver using JSON Wire protocol over an HTTP network as a RESTful API.
+4. The browser driver receives the data and if validation is successful, it communicates those actions to the browser via HTTP.
+5. If the validation is rejected, the errors are communicated back to the client.
+6. Once the browser initializes, the driver performs the actions one by one, hence performing the testing like a manual tester through automation.
+7. The commands are sent through HTTP and the response is received via the same protocol to the driver.
+8. Once all the actions are performed, the browser shuts down and the driver communicates the results to the client.
  
 
