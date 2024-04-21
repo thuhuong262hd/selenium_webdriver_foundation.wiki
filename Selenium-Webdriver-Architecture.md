@@ -12,4 +12,10 @@ Welcome to the selenium_webdriver_foundation wiki!
 # Selenium Webdriver Architecture
 <img width="802" alt="image" src="https://github.com/thuhuong262hd/selenium_webdriver_foundation/assets/22976405/c31b3e97-6bb1-4499-b5ad-0cbcee9384c0">
 
+Selenium Webdriver Architectire is made up of four major components 
+1. Selenium Client Library 
+2. JSON wire protocol over HTTP 
+3. Browser Drivers 
+4. Browsers
+ 
 
