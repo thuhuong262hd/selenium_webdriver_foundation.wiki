@@ -13,12 +13,13 @@ Welcome to the selenium_webdriver_foundation wiki!
 <img width="802" alt="image" src="https://github.com/thuhuong262hd/selenium_webdriver_foundation/assets/22976405/c31b3e97-6bb1-4499-b5ad-0cbcee9384c0">
 
 Selenium Webdriver Architectire is made up of four major components 
+<img width="808" alt="image" src="https://github.com/thuhuong262hd/selenium_webdriver_foundation/assets/22976405/19b03dd9-f0ea-4802-9171-4d4eebdb158d">
+
 1. Selenium Client Library 
-2. JSON wire protocol over HTTP 
+2. JSON wire protocol over HTTP: is an acronym for JavaScript Object Notation. It is an open standard that provides a transport mechanism for transferring data between client and server on the web. JSON serves as a REST (Representational State Transfer) API that exchanges information between HTTP servers.
 3. Browser Drivers 
 4. Browsers
 
-<img width="808" alt="image" src="https://github.com/thuhuong262hd/selenium_webdriver_foundation/assets/22976405/19b03dd9-f0ea-4802-9171-4d4eebdb158d">
 
  
 
